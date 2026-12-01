@@ -208,4 +208,4 @@ The saved image includes the processed visualization.
 
 # 📄 License
 
-This project is licensed under the **GNU General Public License v3.0** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the PolyForm Noncommercial License 1.0.0 and may be used for noncommercial purposes only. Academic research, teaching, and personal study are permitted uses under this license. Any commercial use requires prior written permission from the copyright holder. See LICENSE for the full terms.
